@@ -2,7 +2,6 @@ Title: Just a moment...
 
 URL Source: https://www.iso.org/committee/46706.html
 
-Warning: This page maybe not yet fully loaded, consider explicitly specify a timeout.
 Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
 
 Markdown Content:
