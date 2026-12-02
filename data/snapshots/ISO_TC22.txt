@@ -2,7 +2,7 @@ Title: ISO/TC 22 - Road vehicles
 
 URL Source: https://www.iso.org/committee/46706.html
 
-Published Time: Mon, 30 Nov 2026 20:40:03 GMT
+Published Time: Wed, 02 Dec 2026 04:23:55 GMT
 
 Markdown Content:
 [Skip to main content](https://www.iso.org/committee/46706.html#content)
@@ -24,7 +24,7 @@ Menu
 *   [About ISO](https://www.iso.org/about "ISO brings together global experts to develop International Standards that help solve problems and drive innovation.")
 *   [Insights & news](https://www.iso.org/committee/46706.html)[Insights](https://www.iso.org/committee/46706.html)[All insights](https://www.iso.org/insights) [Healthcare](https://www.iso.org/insights/filtered-list-healthcare) [Artificial intelligence](https://www.iso.org/insights/filtered-list-artificial-intelligence) [Climate change](https://www.iso.org/insights/filtered-list-climate-change) [Transport](https://www.iso.org/insights/filtered-list-transport)   [](https://www.iso.org/committee/46706.html)[Cybersecurity](https://www.iso.org/insights/filtered-list-information-security) [Quality management](https://www.iso.org/insights/filtered-list-quality-management) [Renewable energy](https://www.iso.org/insights/filtered-list-renewable-energy) [Occupational health and safety](https://www.iso.org/insights/filtered-list-occupational-health-and-safety) [Quantum computing](https://www.iso.org/insights/filtered-list-quantum-computing)   [News](https://www.iso.org/committee/46706.html)[Expert talk](https://www.iso.org/insights/thought-leadership) [Standards world](https://www.iso.org/insights/standards-world) [Media kit](https://www.iso.org/home/insights-news/news/dossier-medias.html)   [Resources](https://www.iso.org/committee/46706.html)[ISO 9001 explained](https://www.iso.org/insights/iso-9001-explained "ISO 9001:2026 is the International Standard for quality management systems, supporting consistency, efficiency, customer satisfaction and continual improvement.") [ISO 14001 explained](https://www.iso.org/insights/iso-14001-explained "ISO 14001:2015 is the International Standard for environmental management systems. It helps organizations manage their environmental impacts, comply with applicable legal requirements, prevent pollution and improve environmental performance over time.") [Digital product passports explained](https://www.iso.org/insights/digital-product-passports-explained "This guide explains the main principles behind digital product passports, the role of standards and the steps organizations can take to prepare.") [ISO/IEC 42001 explained](https://www.iso.org/insights/iso-42001-explained "ISO/IEC 42001 is the International Standard for AI management systems. ") [More Standards explained](https://www.iso.org/home/insights-news/resources/standards-explained.html)      
 *   [Taking part](https://www.iso.org/developing-standards.html "Find out how the ISO process bring together global experts to create standards that are chosen the world over.")
-*   [Vision](https://www.iso.org/committee/46706.html)[Our compass](https://www.iso.org/committee/46706.html)[Strategy 2030](https://www.iso.org/vision) [Drivers of change](https://www.iso.org/vision/drivers-of-change) [Goals and priorities](https://www.iso.org/vision/goals-and-priorities)   [What we stand for](https://www.iso.org/committee/46706.html)[Standards for a better world (SDGs)](https://www.iso.org/vision/sdg "Organizations and companies looking to contribute to the SDGs will find that International Standards provide effective tools to help them rise to the challenge.") [Climate action](https://www.iso.org/vision/climate "The ISO Climate Action Kit is a collection of case studies from around the world on how standards can be effectively used as a tool for sustainability.") [Young professionals in standards](https://www.iso.org/vision/young-professionals)      
+*   [Vision](https://www.iso.org/committee/46706.html)[Our compass](https://www.iso.org/committee/46706.html)[Strategy 2030](https://www.iso.org/vision) [Drivers of change](https://www.iso.org/vision/drivers-of-change) [Goals and priorities](https://www.iso.org/vision/goals-and-priorities)   [What we stand for](https://www.iso.org/committee/46706.html)[Standards for a better world (SDGs)](https://www.iso.org/vision/sdg "Organizations and companies looking to contribute to the SDGs will find that International Standards provide effective tools to help them rise to the challenge.") [Climate action](https://www.iso.org/vision/climate "The ISO Climate Action Kit is a collection of case studies from around the world on how standards can be effectively used as a tool for sustainability.") [Gender equality](https://www.iso.org/vision/gender-equality) [Young professionals in standards](https://www.iso.org/vision/young-professionals)      
 *   [Store](https://www.iso.org/store.html "Are you looking to buy International Standards, guidelines, collections and checklists? They're all right here, in the ISO Store.")
 
 Search
@@ -78,12 +78,12 @@ This committee contributes with 26 standards to the following [Sustainable Devel
 
 [3 Good Health and Well-being](https://www.iso.org/vision/sdg/3 "Good Health and Well-being")[4 Quality Education](https://www.iso.org/vision/sdg/4 "Quality Education")[9 Industry, Innovation and Infrastructure](https://www.iso.org/vision/sdg/9 "Industry, Innovation and Infrastructure")[11 Sustainable Cities and Communities](https://www.iso.org/vision/sdg/11 "Sustainable Cities and Communities")[12 Responsible Consumption and Production](https://www.iso.org/vision/sdg/12 "Responsible Consumption and Production")[13 Climate Action](https://www.iso.org/vision/sdg/13 "Climate Action")
 
-[1067](https://www.iso.org/contents/data/committee/04/67/46706/x/catalogue/p/1/u/0/w/0/d/0)
+[1068](https://www.iso.org/contents/data/committee/04/67/46706/x/catalogue/p/1/u/0/w/0/d/0)
 Published ISO standards*
 
 of which [26](https://www.iso.org/contents/data/committee/04/67/46706/x/catalogue/p/1/u/0/w/0/d/0#projects) under the direct responsibility of ISO/TC 22
 
-[247](https://www.iso.org/contents/data/committee/04/67/46706/x/catalogue/p/0/u/1/w/0/d/0)
+[245](https://www.iso.org/contents/data/committee/04/67/46706/x/catalogue/p/0/u/1/w/0/d/0)
 ISO standards under development*
 
 of which [1](https://www.iso.org/contents/data/committee/04/67/46706/x/catalogue/p/0/u/1/w/0/d/0#projects) under the direct responsibility of ISO/TC 22
@@ -316,7 +316,7 @@ Web: [http://www.afnor.org](http://www.afnor.org/ "email")
 
 Making lives**_easier_**,**_safer_**and**_better_**.
 
-[Sign up](https://www.iso.org/cms/live/live/en/sites/isoorg/mailing/iso-insights-subscription.html)
+[Sign up](https://www.iso.org/insights/subscribe)
 
 for email updates
 
