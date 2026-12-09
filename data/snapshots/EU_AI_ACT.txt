@@ -2,7 +2,7 @@ Title: AI Act
 
 URL Source: https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai
 
-Published Time: Tue, 08 Dec 2026 19:00:10 GMT
+Published Time: Wed, 09 Dec 2026 22:14:28 GMT
 
 Markdown Content:
 ## A Risk-based Approach

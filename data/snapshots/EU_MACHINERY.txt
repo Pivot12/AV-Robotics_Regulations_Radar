@@ -63,8 +63,8 @@ Market surveillance ensures that products on the EU market do not endanger EU wo
 
 See the lists of national market surveillance authorities linked below.
 
-*   [contact points by sector (09. Machinery)](https://single-market-economy.ec.europa.eu/document/download/209337a2-bded-4711-8143-096515e56d5d_en?filename=R-MSA_by_SECTOR%281%29.pdf)
-*   [contacts by EU country](https://single-market-economy.ec.europa.eu/document/download/6fc4ff54-46c7-4549-af1b-5b09dc7b5841_en?filename=R-MSA_by_COUNTRY.pdf)
+*   [contact points by sector (09. Machinery)](https://single-market-economy.ec.europa.eu/document/download/209337a2-bded-4711-8143-096515e56d5d_en?filename=R-MSA_by_SECTOR.pdf)
+*   [contacts by EU country](https://single-market-economy.ec.europa.eu/document/download/6fc4ff54-46c7-4549-af1b-5b09dc7b5841_en?filename=R-MSA_by_COUNTRY%281%29.pdf)
 
 European cooperation on market surveillance takes place through informal groups of market surveillance authorities, called Administrative Cooperation groups (AdCos). The Commission supports these groups. The AdCo on machinery generally meets twice per year, either in Brussels or in another European location. The group works autonomously to a great extent.
 
