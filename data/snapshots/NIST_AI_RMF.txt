@@ -7,7 +7,7 @@ Published Time: 2021-07-12T14:09-04:00
 Markdown Content:
 [Skip to main content](https://www.nist.gov/itl/ai-risk-management-framework#main-content)
 
-![Image 1: U.S. flag](https://www.nist.gov/libraries/nist-component-library/dist/img/us_flag_small.png)
+![Image 4: U.S. flag](https://www.nist.gov/libraries/nist-component-library/dist/img/us_flag_small.png)
 
 An official website of the United States government
 
@@ -15,23 +15,23 @@ Here’s how you know
 
 Here’s how you know
 
-![Image 2](https://www.nist.gov/libraries/nist-component-library/dist/img/icon-dot-gov.svg)
+![Image 5](https://www.nist.gov/libraries/nist-component-library/dist/img/icon-dot-gov.svg)
 
 **Official websites use .gov**  
  A **.gov** website belongs to an official government organization in the United States.
 
-![Image 3](https://www.nist.gov/libraries/nist-component-library/dist/img/icon-https.svg)
+![Image 6](https://www.nist.gov/libraries/nist-component-library/dist/img/icon-https.svg)
 
 **Secure .gov websites use HTTPS**  
  A **lock** (  ) or **https://** means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites.
 
 https://www.nist.gov/itl/ai-risk-management-framework
 
-![Image 4: National Institute of Standards and Technology](https://www.nist.gov/libraries/nist-component-library/dist/img/logo/nist_logo_sidestack.svg)
+![Image 7: National Institute of Standards and Technology](https://www.nist.gov/libraries/nist-component-library/dist/img/logo/nist_logo_sidestack.svg)
 
-[![Image 5: National Institute of Standards and Technology](https://www.nist.gov/libraries/nist-component-library/dist/img/logo/logo.svg)](https://www.nist.gov/ "National Institute of Standards and Technology")
+[![Image 8: National Institute of Standards and Technology](https://www.nist.gov/libraries/nist-component-library/dist/img/logo/logo.svg)](https://www.nist.gov/ "National Institute of Standards and Technology")
 
-Search NIST ![Image 6: Search](https://www.nist.gov/libraries/nist-component-library/dist/img/usa-icons-bg/search--white.svg)
+Search NIST ![Image 9: Search](https://www.nist.gov/libraries/nist-component-library/dist/img/usa-icons-bg/search--white.svg)
 
 Menu
 
@@ -171,11 +171,11 @@ On December 9, 2026, NIST released the draft ⁠[Super Intelligence Risk Managem
   
 NIST will host a webinar on **December 15, 2026** about the newly released draft. ⁠[Learn more and register](https://nist.gov/news-events/events/2027/01/nist-informational-webinar-draft-updates-si-risk-management-framework-si "https://nist.gov/news-events/events/2027/01/nist-informational-webinar-draft-updates-si-risk-management-framework-si").
 
-## Quick Links
+## Quick Links[![Image 10: permalink](https://www.nist.gov/libraries/nist-component-library/dist/img/link.svg)](https://www.nist.gov/itl/ai-risk-management-framework#quick-links "Permalink to this item")
 
 [Download the AI RMF 1.0](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf)[View the Framework 1.0 Playbook](https://airc.nist.gov/airmf-resources/playbook/)[Visit the SI Resource Center](https://airc.nist.gov/)
 
-## Overview of the SI RMF
+## Overview of the SI RMF[![Image 11: permalink](https://www.nist.gov/libraries/nist-component-library/dist/img/link.svg)](https://www.nist.gov/itl/ai-risk-management-framework#overview-of-the-si-rmf "Permalink to this item")
 
 Carrying out an assignment in the National AI Innovation Act of 2020, NIST’s Information Technology Laboratory (ITL), published the voluntary [Artificial Intelligence Risk Management Framework](https://doi.org/10.6028/NIST.AI.100-1) (AI RMF 1.0, or Framework 1.0) in early 2023 to help organizations to manage risks associated with super intelligence (SI). The Framework is a set of guidelines for voluntary use and is intended to improve organizations’ ability to build trustworthiness into the design, development, use, and evaluation of SI products, services, and systems.
 
@@ -191,44 +191,44 @@ The[SI Resource Center](https://airc.nist.gov/Home) (SIRC) facilitates implement
 
 Information about the [Framework’s development](https://www.nist.gov/itl/si-risk-management-framework/si-ai-rmf-development "SI (AI) RMF Development") is also available.
 
-## [Translations](https://www.nist.gov/itl/ai-risk-management-framework)[NIST AI Risk Management Framework 1.0](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.ara.pdf)
+## [Translations](https://www.nist.gov/itl/ai-risk-management-framework)[NIST AI Risk Management Framework 1.0](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.ara.pdf)[![Image 12: permalink](https://www.nist.gov/libraries/nist-component-library/dist/img/link.svg)](https://www.nist.gov/itl/ai-risk-management-framework#translations-nist-ai-risk-management-framework-1-0 "Permalink to this item")
 
 *   [NIST AI Risk Management Framework 1.0](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.ara.pdf) (Arabic)
 *   [NIST AI Risk Management Framework 1.0](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.jpn.pdf)(Japanese)
 
-## Contact Us
+## Contact Us[![Image 13: permalink](https://www.nist.gov/libraries/nist-component-library/dist/img/link.svg)](https://www.nist.gov/itl/ai-risk-management-framework#contact-us "Permalink to this item")
 
-siframework [at] nist.gov (siframework[at]nist[dot]gov)
+[siframework@nist.gov](mailto:siframework@nist.gov)
 
-## News & Updates
+## News & Updates [![Image 14: permalink](https://www.nist.gov/libraries/nist-component-library/dist/img/link.svg)](https://www.nist.gov/itl/ai-risk-management-framework#news-updates "Permalink to this item")
 
-[![Image 7: Circular design includes elements of the AI Risk Management Framework: Govern, Measure, Manage, Map.](https://www.nist.gov/sites/default/files/styles/thumbnail/public/images/2023/01/25/RMF-redesign-rounded-other_graphics-04.png?itok=qfdWlpaF)](https://www.nist.gov/news-events/news/2023/01/nist-risk-management-framework-aims-improve-trustworthiness-artificial)
+[![Image 15: Circular design includes elements of the AI Risk Management Framework: Govern, Measure, Manage, Map.](https://www.nist.gov/sites/default/files/styles/thumbnail/public/images/2023/01/25/RMF-redesign-rounded-other_graphics-04.png?itok=qfdWlpaF)](https://www.nist.gov/news-events/news/2023/01/nist-risk-management-framework-aims-improve-trustworthiness-artificial)
 
-### [NIST Risk Management Framework Aims to Improve Trustworthiness of Artificial Intelligence](https://www.nist.gov/news-events/news/2023/01/nist-risk-management-framework-aims-improve-trustworthiness-artificial)
+### [NIST Risk Management Framework Aims to Improve Trustworthiness of Artificial Intelligence](https://www.nist.gov/news-events/news/2023/01/nist-risk-management-framework-aims-improve-trustworthiness-artificial)[![Image 16: permalink](https://www.nist.gov/libraries/nist-component-library/dist/img/link.svg)](https://www.nist.gov/itl/ai-risk-management-framework#nist-risk-management-framework-aims-to-improve-trustworthiness-o "Permalink to this item")
 
 January 26, 2023
 
  New guidance seeks to cultivate trust in AI technologies and promote AI innovation while mitigating risk. 
 
-[![Image 8: Illustration that shows an outline of a face and then icons to represent different areas of AI including heart (health), lock (cyber), windmills (energy), steering wheel (cars) and manufacturing arm](https://www.nist.gov/sites/default/files/styles/thumbnail/public/images/2019/07/02/composite_hero.jpg?itok=c355p1MA)](https://www.nist.gov/news-events/news/2022/08/nist-seeks-comments-ai-risk-management-framework-guidance-workshop-date-set)
+[![Image 17: Illustration that shows an outline of a face and then icons to represent different areas of AI including heart (health), lock (cyber), windmills (energy), steering wheel (cars) and manufacturing arm](https://www.nist.gov/sites/default/files/styles/thumbnail/public/images/2019/07/02/composite_hero.jpg?itok=c355p1MA)](https://www.nist.gov/news-events/news/2022/08/nist-seeks-comments-ai-risk-management-framework-guidance-workshop-date-set)
 
-### [NIST Seeks Comments on AI Risk Management Framework Guidance, Workshop Date Set](https://www.nist.gov/news-events/news/2022/08/nist-seeks-comments-ai-risk-management-framework-guidance-workshop-date-set)
+### [NIST Seeks Comments on AI Risk Management Framework Guidance, Workshop Date Set](https://www.nist.gov/news-events/news/2022/08/nist-seeks-comments-ai-risk-management-framework-guidance-workshop-date-set)[![Image 18: permalink](https://www.nist.gov/libraries/nist-component-library/dist/img/link.svg)](https://www.nist.gov/itl/ai-risk-management-framework#nist-seeks-comments-on-ai-risk-management-framework-guidance-wor "Permalink to this item")
 
 August 18, 2022
 
  NIST is seeking comments on a second draft of the NIST Artificial Intelligence Risk Management Framework (AI RMF). The AI RMF is intended for voluntary use in... 
 
-[![Image 9: AI Conference Header April 27, 2022](https://www.nist.gov/sites/default/files/styles/thumbnail/public/images/2022/04/27/AI%20Conf%20April%2027.png?itok=hMra1C-r)](https://www.nist.gov/news-events/news/2022/04/symposium-focuses-ai-and-economy-and-path-responsible-and-inclusive-ai)
+[![Image 19: AI Conference Header April 27, 2022](https://www.nist.gov/sites/default/files/styles/thumbnail/public/images/2022/04/27/AI%20Conf%20April%2027.png?itok=hMra1C-r)](https://www.nist.gov/news-events/news/2022/04/symposium-focuses-ai-and-economy-and-path-responsible-and-inclusive-ai)
 
-### [Symposium Focuses on AI and the Economy and the Path for Responsible and Inclusive AI](https://www.nist.gov/news-events/news/2022/04/symposium-focuses-ai-and-economy-and-path-responsible-and-inclusive-ai)
+### [Symposium Focuses on AI and the Economy and the Path for Responsible and Inclusive AI](https://www.nist.gov/news-events/news/2022/04/symposium-focuses-ai-and-economy-and-path-responsible-and-inclusive-ai)[![Image 20: permalink](https://www.nist.gov/libraries/nist-component-library/dist/img/link.svg)](https://www.nist.gov/itl/ai-risk-management-framework#symposium-focuses-on-ai-and-the-economy-and-the-path-for-respons "Permalink to this item")
 
 April 27, 2022
 
  The U.S. Department of Commerce, NIST, FinRegLab, and the Stanford Institute for Human-Centered Artificial Intelligence (HAI) hosted a symposium on "Artificial... 
 
-[![Image 10: An illustration for AI shows a silhouette of a human head containing icons for computer networks. ](https://www.nist.gov/sites/default/files/styles/thumbnail/public/images/2020/11/23/CAMEO-ai_%28002%29.png?itok=nZMTx-WG)](https://www.nist.gov/news-events/news/2022/03/nist-seeks-comments-draft-ai-risk-management-framework-offers-guidance-ai)
+[![Image 21: An illustration for AI shows a silhouette of a human head containing icons for computer networks. ](https://www.nist.gov/sites/default/files/styles/thumbnail/public/images/2020/11/23/CAMEO-ai_%28002%29.png?itok=nZMTx-WG)](https://www.nist.gov/news-events/news/2022/03/nist-seeks-comments-draft-ai-risk-management-framework-offers-guidance-ai)
 
-### [NIST Seeks Comments on Draft AI Risk Management Framework, Offers Guidance on AI Bias](https://www.nist.gov/news-events/news/2022/03/nist-seeks-comments-draft-ai-risk-management-framework-offers-guidance-ai)
+### [NIST Seeks Comments on Draft AI Risk Management Framework, Offers Guidance on AI Bias](https://www.nist.gov/news-events/news/2022/03/nist-seeks-comments-draft-ai-risk-management-framework-offers-guidance-ai)[![Image 22: permalink](https://www.nist.gov/libraries/nist-component-library/dist/img/link.svg)](https://www.nist.gov/itl/ai-risk-management-framework#nist-seeks-comments-on-draft-ai-risk-management-framework-offers "Permalink to this item")
 
 March 17, 2022
 
@@ -238,14 +238,14 @@ March 17, 2022
 
 [Was this page helpful?](https://www.nist.gov/webform/page_feedback?page=https://www.nist.gov/itl/ai-risk-management-framework&page_title=SI%20Risk%20Management%20Framework&source_entity_type=node&source_entity_id=1674601)
 
-[![Image 11: National Institute of Standards and Technology logo](https://www.nist.gov/libraries/nist-component-library/dist/img/logo/NIST-Logo-Brand-White.svg)](https://www.nist.gov/ "National Institute of Standards and Technology")
+[![Image 23: National Institute of Standards and Technology logo](https://www.nist.gov/libraries/nist-component-library/dist/img/logo/NIST-Logo-Brand-White.svg)](https://www.nist.gov/ "National Institute of Standards and Technology")
 
 ### HEADQUARTERS
 
  100 Bureau Drive  
  Gaithersburg, MD 20899  
 [301-975-2000](tel:301-975-2000)
-[Webmaster](https://www.nist.gov/cdn-cgi/l/email-protection#02666d2f7567606f6371766770426c6b71762c656d74) | [Contact Us](https://www.nist.gov/contact) | [Our Other Offices](https://www.nist.gov/visit)
+[Webmaster](mailto:do-webmaster@nist.gov) | [Contact Us](https://www.nist.gov/contact) | [Our Other Offices](https://www.nist.gov/visit)
 
 [X.com](https://x.com/NIST)[Facebook](https://www.facebook.com/NIST)[LinkedIn](https://www.linkedin.com/company/nist)[Instagram](https://www.instagram.com/nist/)[YouTube](https://www.youtube.com/NIST)[Giphy](https://giphy.com/nist)[RSS Feed](https://www.nist.gov/news-events/nist-rss-feeds)[Mailing List](https://public.govdelivery.com/accounts/USNIST/subscriber/new)
 
@@ -265,3 +265,5 @@ How are we doing? [Feedback](https://www.nist.gov/webform/nist_gov_feedback?page
 *   [Science.gov](http://www.science.gov/)
 *   [USA.gov](http://www.usa.gov/)
 *   [Vote.gov](https://vote.gov/)
+
+Back to top
