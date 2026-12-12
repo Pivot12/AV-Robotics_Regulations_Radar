@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastRun": "2026-12-12T01:08:49.082Z",
+    "lastRun": "2026-12-12T23:40:50.310Z",
     "sourcesMonitored": 14
   },
   "sources": [
@@ -10,10 +10,10 @@
       "authority": "UNECE WP.29 GRVA",
       "region": "Autonomous Vehicles",
       "url": "https://unece.org/transport/vehicle-regulations-wp29/working-parties/grva",
-      "lastChecked": "2026-12-12T01:07:58.548Z",
+      "lastChecked": "2026-12-12T23:40:18.194Z",
       "status": "changed",
-      "chars": 522,
-      "delta": 35
+      "chars": 487,
+      "delta": -35
     },
     {
       "key": "NHTSA_AV",
@@ -21,10 +21,10 @@
       "authority": "NHTSA",
       "region": "Autonomous Vehicles",
       "url": "https://www.nhtsa.gov/vehicle-safety/automated-vehicles-safety",
-      "lastChecked": "2026-12-12T01:08:02.075Z",
+      "lastChecked": "2026-12-12T23:40:21.784Z",
       "status": "changed",
-      "chars": 8177,
-      "delta": -47
+      "chars": 8224,
+      "delta": 47
     },
     {
       "key": "NHTSA_SGO",
@@ -32,10 +32,10 @@
       "authority": "NHTSA",
       "region": "Autonomous Vehicles",
       "url": "https://www.nhtsa.gov/laws-regulations/standing-general-order-crash-reporting",
-      "lastChecked": "2026-12-12T01:08:06.474Z",
+      "lastChecked": "2026-12-12T23:40:23.262Z",
       "status": "changed",
-      "chars": 18506,
-      "delta": -47
+      "chars": 18553,
+      "delta": 47
     },
     {
       "key": "CA_DMV_AV",
@@ -43,10 +43,10 @@
       "authority": "California DMV",
       "region": "Autonomous Vehicles",
       "url": "https://www.dmv.ca.gov/portal/vehicle-industry-services/autonomous-vehicles/",
-      "lastChecked": "2026-12-12T01:08:13.121Z",
-      "status": "changed",
+      "lastChecked": "2026-12-12T23:40:24.828Z",
+      "status": "unchanged",
       "chars": 20540,
-      "delta": 401
+      "delta": 0
     },
     {
       "key": "CA_CPUC_AV",
@@ -54,7 +54,7 @@
       "authority": "California CPUC",
       "region": "Autonomous Vehicles",
       "url": "https://www.cpuc.ca.gov/regulatory-services/licensing/transportation-licensing-and-analysis-branch/autonomous-vehicle-programs",
-      "lastChecked": "2026-12-12T01:08:14.873Z",
+      "lastChecked": "2026-12-12T23:40:26.295Z",
       "status": "unchanged",
       "chars": 8419,
       "delta": 0
@@ -65,7 +65,7 @@
       "authority": "ISO/TC 299",
       "region": "Robotics & Machinery Safety",
       "url": "https://www.iso.org/committee/5915511.html",
-      "lastChecked": "2026-12-12T01:08:19.854Z",
+      "lastChecked": "2026-12-12T23:40:28.817Z",
       "status": "unchanged",
       "chars": 462,
       "delta": 0
@@ -76,10 +76,10 @@
       "authority": "A3 / RIA",
       "region": "Robotics & Machinery Safety",
       "url": "https://www.automate.org/robotics/standards",
-      "lastChecked": "2026-12-12T01:08:23.344Z",
+      "lastChecked": "2026-12-12T23:40:33.388Z",
       "status": "changed",
-      "chars": 26743,
-      "delta": 322
+      "chars": 26407,
+      "delta": -336
     },
     {
       "key": "OSHA_ROBOTICS",
@@ -87,10 +87,10 @@
       "authority": "OSHA",
       "region": "Robotics & Machinery Safety",
       "url": "https://www.osha.gov/robotics",
-      "lastChecked": "2026-12-12T01:08:27.192Z",
+      "lastChecked": "2026-12-12T23:40:34.857Z",
       "status": "changed",
-      "chars": 17139,
-      "delta": -47
+      "chars": 17186,
+      "delta": 47
     },
     {
       "key": "EU_MACHINERY",
@@ -98,7 +98,7 @@
       "authority": "European Commission",
       "region": "Robotics & Machinery Safety",
       "url": "https://single-market-economy.ec.europa.eu/sectors/mechanical-engineering/machinery_en",
-      "lastChecked": "2026-12-12T01:08:30.170Z",
+      "lastChecked": "2026-12-12T23:40:36.415Z",
       "status": "unchanged",
       "chars": 10196,
       "delta": 0
@@ -109,10 +109,10 @@
       "authority": "ISO/TC 22",
       "region": "Functional Safety",
       "url": "https://www.iso.org/committee/46706.html",
-      "lastChecked": "2026-12-12T01:08:35.307Z",
+      "lastChecked": "2026-12-12T23:40:37.906Z",
       "status": "changed",
-      "chars": 10606,
-      "delta": -22801
+      "chars": 460,
+      "delta": -10146
     },
     {
       "key": "IEC_61508",
@@ -120,10 +120,10 @@
       "authority": "IEC",
       "region": "Functional Safety",
       "url": "https://www.iec.ch/functionalsafety",
-      "lastChecked": "2026-12-12T01:08:39.400Z",
+      "lastChecked": "2026-12-12T23:40:42.760Z",
       "status": "changed",
-      "chars": 25180,
-      "delta": -197
+      "chars": 25377,
+      "delta": 197
     },
     {
       "key": "EU_AI_ACT",
@@ -131,10 +131,10 @@
       "authority": "European Commission",
       "region": "AI Governance",
       "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
-      "lastChecked": "2026-12-12T01:08:43.847Z",
+      "lastChecked": "2026-12-12T23:40:46.764Z",
       "status": "changed",
-      "chars": 34806,
-      "delta": -851
+      "chars": 35596,
+      "delta": 790
     },
     {
       "key": "NIST_AI_RMF",
@@ -142,10 +142,10 @@
       "authority": "NIST",
       "region": "AI Governance",
       "url": "https://www.nist.gov/itl/ai-risk-management-framework",
-      "lastChecked": "2026-12-12T01:08:45.484Z",
-      "status": "unchanged",
-      "chars": 21386,
-      "delta": 0
+      "lastChecked": "2026-12-12T23:40:48.456Z",
+      "status": "changed",
+      "chars": 19474,
+      "delta": -1912
     },
     {
       "key": "FAA_UAS",
@@ -153,13 +153,83 @@
       "authority": "FAA",
       "region": "Drones / UAS",
       "url": "https://www.faa.gov/uas",
-      "lastChecked": "2026-12-12T01:08:46.905Z",
+      "lastChecked": "2026-12-12T23:40:49.917Z",
       "status": "changed",
-      "chars": 19478,
-      "delta": -47
+      "chars": 19525,
+      "delta": 47
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-12T23:40:18.194Z",
+      "region": "Autonomous Vehicles",
+      "authority": "UNECE WP.29 GRVA",
+      "url": "https://unece.org/transport/vehicle-regulations-wp29/working-parties/grva",
+      "note": "Change detected (Δ -35 chars)"
+    },
+    {
+      "date": "2026-12-12T23:40:21.784Z",
+      "region": "Autonomous Vehicles",
+      "authority": "NHTSA",
+      "url": "https://www.nhtsa.gov/vehicle-safety/automated-vehicles-safety",
+      "note": "Change detected (Δ +47 chars)"
+    },
+    {
+      "date": "2026-12-12T23:40:23.262Z",
+      "region": "Autonomous Vehicles",
+      "authority": "NHTSA",
+      "url": "https://www.nhtsa.gov/laws-regulations/standing-general-order-crash-reporting",
+      "note": "Change detected (Δ +47 chars)"
+    },
+    {
+      "date": "2026-12-12T23:40:33.388Z",
+      "region": "Robotics & Machinery Safety",
+      "authority": "A3 / RIA",
+      "url": "https://www.automate.org/robotics/standards",
+      "note": "Change detected (Δ -336 chars)"
+    },
+    {
+      "date": "2026-12-12T23:40:34.857Z",
+      "region": "Robotics & Machinery Safety",
+      "authority": "OSHA",
+      "url": "https://www.osha.gov/robotics",
+      "note": "Change detected (Δ +47 chars)"
+    },
+    {
+      "date": "2026-12-12T23:40:37.906Z",
+      "region": "Functional Safety",
+      "authority": "ISO/TC 22",
+      "url": "https://www.iso.org/committee/46706.html",
+      "note": "Change detected (Δ -10146 chars)"
+    },
+    {
+      "date": "2026-12-12T23:40:42.760Z",
+      "region": "Functional Safety",
+      "authority": "IEC",
+      "url": "https://www.iec.ch/functionalsafety",
+      "note": "Change detected (Δ +197 chars)"
+    },
+    {
+      "date": "2026-12-12T23:40:46.764Z",
+      "region": "AI Governance",
+      "authority": "European Commission",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+      "note": "Change detected (Δ +790 chars)"
+    },
+    {
+      "date": "2026-12-12T23:40:48.456Z",
+      "region": "AI Governance",
+      "authority": "NIST",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "note": "Change detected (Δ -1912 chars)"
+    },
+    {
+      "date": "2026-12-12T23:40:49.917Z",
+      "region": "Drones / UAS",
+      "authority": "FAA",
+      "url": "https://www.faa.gov/uas",
+      "note": "Change detected (Δ +47 chars)"
+    },
     {
       "date": "2026-12-12T01:07:58.548Z",
       "region": "Autonomous Vehicles",
@@ -789,76 +859,6 @@
       "authority": "IEC",
       "url": "https://www.iec.ch/functionalsafety",
       "note": "Change detected (Δ +0 chars)"
-    },
-    {
-      "date": "2026-11-30T20:47:46.319Z",
-      "region": "AI Governance",
-      "authority": "European Commission",
-      "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
-      "note": "Change detected (Δ +21395 chars)"
-    },
-    {
-      "date": "2026-11-30T20:47:49.171Z",
-      "region": "Drones / UAS",
-      "authority": "FAA",
-      "url": "https://www.faa.gov/uas",
-      "note": "Change detected (Δ +0 chars)"
-    },
-    {
-      "date": "2026-11-29T16:42:27.278Z",
-      "region": "Autonomous Vehicles",
-      "authority": "NHTSA",
-      "url": "https://www.nhtsa.gov/laws-regulations/standing-general-order-crash-reporting",
-      "note": "Change detected (Δ +0 chars)"
-    },
-    {
-      "date": "2026-11-29T16:42:35.174Z",
-      "region": "Robotics & Machinery Safety",
-      "authority": "A3 / RIA",
-      "url": "https://www.automate.org/robotics/standards",
-      "note": "Change detected (Δ -6 chars)"
-    },
-    {
-      "date": "2026-11-29T16:42:36.894Z",
-      "region": "Robotics & Machinery Safety",
-      "authority": "OSHA",
-      "url": "https://www.osha.gov/robotics",
-      "note": "Change detected (Δ +0 chars)"
-    },
-    {
-      "date": "2026-11-29T16:42:42.036Z",
-      "region": "Functional Safety",
-      "authority": "ISO/TC 22",
-      "url": "https://www.iso.org/committee/46706.html",
-      "note": "Change detected (Δ -86 chars)"
-    },
-    {
-      "date": "2026-11-29T16:42:45.951Z",
-      "region": "Functional Safety",
-      "authority": "IEC",
-      "url": "https://www.iec.ch/functionalsafety",
-      "note": "Change detected (Δ +0 chars)"
-    },
-    {
-      "date": "2026-11-29T16:42:47.445Z",
-      "region": "AI Governance",
-      "authority": "European Commission",
-      "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
-      "note": "Change detected (Δ -21395 chars)"
-    },
-    {
-      "date": "2026-11-29T16:42:50.653Z",
-      "region": "Drones / UAS",
-      "authority": "FAA",
-      "url": "https://www.faa.gov/uas",
-      "note": "Change detected (Δ +0 chars)"
-    },
-    {
-      "date": "2026-11-28T16:36:49.314Z",
-      "region": "Autonomous Vehicles",
-      "authority": "NHTSA",
-      "url": "https://www.nhtsa.gov/laws-regulations/standing-general-order-crash-reporting",
-      "note": "Change detected (Δ +47 chars)"
     }
   ]
 }
