@@ -2,22 +2,12 @@ Title: AI Act
 
 URL Source: https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai
 
-Published Time: Fri, 11 Dec 2026 00:00:30 GMT
+Published Time: Sat, 12 Dec 2026 00:00:41 GMT
 
 Markdown Content:
 [Skip to main content](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai#main-content)
 
-![Image 3](https://webtools.europa.eu/images/flags/eu.svg)An official website of the European Union An official EU website How do you know?
-
-All official European Union website addresses are in the **europa.eu** domain.
-
-[See all EU institutions and bodies](https://european-union.europa.eu/institutions-law-budget/institutions-and-bodies/search-all-eu-institutions-and-bodies_en)
-
-This site uses cookies. Visit our [cookies policy page](https://commission.europa.eu/cookies-policy_en) or click the link in any footer for more information and to change your preferences.
-
-[Accept all cookies](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai#accept)[Accept only essential cookies](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai#refuse)
-
-[![Image 4: European Commission logo](https://digital-strategy.ec.europa.eu/themes/contrib/oe_theme/dist/ec/images/logo/logo-ec--mute.svg)](https://commission.europa.eu/index_en)
+[![Image 3: European Commission logo](https://digital-strategy.ec.europa.eu/themes/contrib/oe_theme/dist/ec/images/logo/logo-ec--mute.svg)](https://commission.europa.eu/index_en)
 
 [en](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai)
 
@@ -104,7 +94,7 @@ Although existing legislation provides some protection, it is insufficient to ad
 
 The AI Act defines 4 levels of risk for AI systems:
 
-![Image 5: pyramid showing the four levels of risk: Unacceptable risk; High-risk; limited risk, minimal or no risk](https://ec.europa.eu/information_society/newsroom/image/document/2021-17/pyramid_7F5843E5-9386-8052-931F5C4E98C6E5F2_75757.jpg)
+![Image 4: pyramid showing the four levels of risk: Unacceptable risk; High-risk; limited risk, minimal or no risk](https://ec.europa.eu/information_society/newsroom/image/document/2021-17/pyramid_7F5843E5-9386-8052-931F5C4E98C6E5F2_75757.jpg)
 
 ### Unacceptable risk
 
@@ -165,7 +155,7 @@ The AI Act does not introduce rules for AI that is deemed minimal or no risk. Th
 
 ## How does it all work in practice for providers of high-risk AI systems?
 
-![Image 6: step-by-step process for declaration of conformity](https://ec.europa.eu/information_society/newsroom/image/document/2021-17/ai_lifecycle_visual_7FC0D14E-A775-A92E-DE5A38FDB7C238EB_75759.jpg)
+![Image 5: step-by-step process for declaration of conformity](https://ec.europa.eu/information_society/newsroom/image/document/2021-17/ai_lifecycle_visual_7FC0D14E-A775-A92E-DE5A38FDB7C238EB_75759.jpg)
 
 Once an AI system is on the market, authorities are in charge of market surveillance, deployers ensure human oversight and monitoring, and providers have a post-market monitoring system in place. Providers and deployers will also report serious incidents and malfunctioning.
 
@@ -266,6 +256,13 @@ Follow us
 
 ## Latest News
 
+![Image 6: Glowing blue digital shield with a keyhole over a circuit board grid alongside white text reading](https://digital-strategy.ec.europa.eu/sites/default/files/styles/oe_theme_small_3_2_banner/public/newsroom/items/Grand_Challenge_AI_and_Cyber_3x2_1nrH6gtJEvOy97S6pPJeXt9k8lI_255065.png?itok=FXE1sqeT)
+
+*   Press release
+*   11 December 2026
+
+[Commission launches challenge on AI-powered cybersecurity](https://digital-strategy.ec.europa.eu/en/news/commission-launches-challenge-ai-powered-cybersecurity)
+
 ![Image 7: Text "Digital Europe Programme" against purple background.](https://digital-strategy.ec.europa.eu/sites/default/files/styles/oe_theme_small_3_2_banner/public/newsroom/items/DEP_32_0FVNCO5Qzn1mwdf6ytk3xogzN9g_254602.png?itok=5_14oWg4)
 
 *   Digibyte
@@ -300,13 +297,6 @@ Follow us
 *   05 November 2026
 
 [Commission launches Education and Skills package to tackle declining basic skills, rapid digital change and teacher shortages](https://digital-strategy.ec.europa.eu/en/news/commission-launches-education-and-skills-package-tackle-declining-basic-skills-rapid-digital-change)
-
-![Image 12: 3D rendering of the exhibition space featuring a Virtual Studio, Spatial Zone with interactive demonstrations, and Digital Twins area.](https://digital-strategy.ec.europa.eu/sites/default/files/styles/oe_theme_small_3_2_banner/public/newsroom/items/VWA_Demo_Space_S_definitive_34_gauche_2ASuOLLiapc0koX9kj9ikMphO70_251034.png?itok=i9l7zyv_)
-
-*   Digibyte
-*   30 October 2026
-
-[First Virtual Worlds Partnership Annual Forum to take place in Valencia](https://digital-strategy.ec.europa.eu/en/news/first-virtual-worlds-partnership-annual-forum-take-place-valencia)
 
 [Browse Artificial intelligence](https://digital-strategy.ec.europa.eu/en/related-content?topic=119)
 
@@ -352,11 +342,11 @@ The EU’s approach to artificial intelligence promotes excellence and trust, by
 
 ### Dig deeper
 
-*   ![Image 13: Person holding a glowing, futuristic representation of a scale of justice in their cupped hands. Around the scale are various technological icons, including data storage, cloud computing, and a human head outline with binary code, suggesting artificial intelligence.](https://digital-strategy.ec.europa.eu/sites/default/files/styles/newsroom_thumbnail/public/2025-02/AI_card_1main%20proposal.jpg?itok=hvx_RHoE)[The enforcement framework of the AI Act](https://digital-strategy.ec.europa.eu/en/policies/enforcement-ai-act) The enforcement of the AI Act is shared between the AI Office, the European Data Protection...    
-*   ![Image 14: Two people in a professional environment, surrounded by different computers and other devices, suggesting a hi-tech environment.](https://digital-strategy.ec.europa.eu/sites/default/files/styles/newsroom_thumbnail/public/2025-05/iStock_GettyImages_1352825028__gorodenkoff_QzCOC7dbQkJTVlL8Hz4wpgWkA6I_189049%5B1%5D.jpg?itok=rEDbey1b)[AI talent, skills and literacy](https://digital-strategy.ec.europa.eu/en/policies/ai-talent-skills-and-literacy) The Commission aims to increase the number of AI experts by training and attracting more researchers...    
-*   ![Image 15: Man with a wrench and a woman working at a laptop. A browser window featuring gear icons, a loading bar, and an AI brain symbol on the back. Symbolising AI Act standards](https://digital-strategy.ec.europa.eu/sites/default/files/styles/newsroom_thumbnail/public/2025-12/ApplyAI_3Annex2.jpg?itok=xWzrN5J9)[Standardisation of the AI Act](https://digital-strategy.ec.europa.eu/en/policies/ai-act-standardisation) Harmonised standards will offer legal certainty under the AI Act, support innovation, and position...    
-*   ![Image 16: A hand holds glowing justice scales, surrounded by gears representing AI, technology, and innovation, symbolising the intersection of law, artificial intelligence, and tech.](https://digital-strategy.ec.europa.eu/sites/default/files/styles/newsroom_thumbnail/public/2025-07/GettyImages-1974055076%20%C2%A9%20Aree%20Sarak.jpg?itok=xz2m3LZU)[AI Act Whistleblower Tool](https://digital-strategy.ec.europa.eu/en/policies/ai-act-whistleblower-tool) The AI Act Whistleblower Tool empowers insiders working with AI systems to securely submit a report...    
-*   ![Image 17: AI Act complaints tool](https://digital-strategy.ec.europa.eu/sites/default/files/styles/newsroom_thumbnail/public/2026-07/AI_card_AIActSD.jpg?itok=6-TOPFOY)[AI Act Complaints tool](https://digital-strategy.ec.europa.eu/en/policies/ai-act-complaints-tool) The AI Act Complaints Tool allows individuals and organisations to submit complaints to the AI...    
+*   ![Image 12: Person holding a glowing, futuristic representation of a scale of justice in their cupped hands. Around the scale are various technological icons, including data storage, cloud computing, and a human head outline with binary code, suggesting artificial intelligence.](https://digital-strategy.ec.europa.eu/sites/default/files/styles/newsroom_thumbnail/public/2025-02/AI_card_1main%20proposal.jpg?itok=hvx_RHoE)[The enforcement framework of the AI Act](https://digital-strategy.ec.europa.eu/en/policies/enforcement-ai-act) The enforcement of the AI Act is shared between the AI Office, the European Data Protection...    
+*   ![Image 13: Two people in a professional environment, surrounded by different computers and other devices, suggesting a hi-tech environment.](https://digital-strategy.ec.europa.eu/sites/default/files/styles/newsroom_thumbnail/public/2025-05/iStock_GettyImages_1352825028__gorodenkoff_QzCOC7dbQkJTVlL8Hz4wpgWkA6I_189049%5B1%5D.jpg?itok=rEDbey1b)[AI talent, skills and literacy](https://digital-strategy.ec.europa.eu/en/policies/ai-talent-skills-and-literacy) The Commission aims to increase the number of AI experts by training and attracting more researchers...    
+*   ![Image 14: Man with a wrench and a woman working at a laptop. A browser window featuring gear icons, a loading bar, and an AI brain symbol on the back. Symbolising AI Act standards](https://digital-strategy.ec.europa.eu/sites/default/files/styles/newsroom_thumbnail/public/2025-12/ApplyAI_3Annex2.jpg?itok=xWzrN5J9)[Standardisation of the AI Act](https://digital-strategy.ec.europa.eu/en/policies/ai-act-standardisation) Harmonised standards will offer legal certainty under the AI Act, support innovation, and position...    
+*   ![Image 15: A hand holds glowing justice scales, surrounded by gears representing AI, technology, and innovation, symbolising the intersection of law, artificial intelligence, and tech.](https://digital-strategy.ec.europa.eu/sites/default/files/styles/newsroom_thumbnail/public/2025-07/GettyImages-1974055076%20%C2%A9%20Aree%20Sarak.jpg?itok=xz2m3LZU)[AI Act Whistleblower Tool](https://digital-strategy.ec.europa.eu/en/policies/ai-act-whistleblower-tool) The AI Act Whistleblower Tool empowers insiders working with AI systems to securely submit a report...    
+*   ![Image 16: AI Act complaints tool](https://digital-strategy.ec.europa.eu/sites/default/files/styles/newsroom_thumbnail/public/2026-07/AI_card_AIActSD.jpg?itok=6-TOPFOY)[AI Act Complaints tool](https://digital-strategy.ec.europa.eu/en/policies/ai-act-complaints-tool) The AI Act Complaints Tool allows individuals and organisations to submit complaints to the AI...    
 
 Previous Next
 
@@ -385,7 +375,7 @@ Directorate-General for Communications Networks, Content and Technology
 *   [About Directorate-General CONNECT](https://ec.europa.eu/info/departments/communications-networks-content-and-technology_en)
 *   [Language Policy](https://digital-strategy.ec.europa.eu/en/pages/legal-notice#ecl-inpage-kyoexp6k)
 
-[![Image 18: European Commission logo](https://digital-strategy.ec.europa.eu/themes/contrib/oe_theme/dist/ec/images/logo/negative/logo-ec--en.svg)](https://commission.europa.eu/index_en)
+[![Image 17: European Commission logo](https://digital-strategy.ec.europa.eu/themes/contrib/oe_theme/dist/ec/images/logo/negative/logo-ec--en.svg)](https://commission.europa.eu/index_en)
 
 Follow the European Commission
 

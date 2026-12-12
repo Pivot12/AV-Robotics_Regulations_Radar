@@ -4,7 +4,7 @@ URL Source: https://www.iec.ch/functionalsafety
 
 Final URL: https://www.iec.ch/functional-safety
 
-Published Time: Fri, 11 Dec 2026 00:54:27 GMT
+Published Time: Sat, 12 Dec 2026 01:08:41 GMT
 
 Markdown Content:
 [Skip to main content](https://www.iec.ch/functional-safety#main-content)[Technical Committee 150](https://www.iec.ch/tc150)
@@ -431,11 +431,3 @@ The **Advisory Committee on Safety** ([ACOS](https://www.iec.ch/dyn/www/f?p=103:
 *   [Media resources](https://www.iec.ch/media-resources)
 
 [Copyright © IEC 2026](https://www.iec.ch/copyright "Copyright"). All rights reserved.
-
-Back to top
-
-## We use cookies on this site to enhance your user experience
-
-By clicking the Accept button, you agree to us doing so. [More info](https://www.iec.ch/node/40319)
-
-Accept No, thanks
