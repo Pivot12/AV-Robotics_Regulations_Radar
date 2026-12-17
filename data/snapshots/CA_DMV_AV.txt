@@ -388,8 +388,6 @@ The following pages provided on the DMV website cannot be translated using Googl
 *   Field Office Locations
 *   Online Applications
 
-Powered by [![Image 5: Google Translate](https://www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png)Translate](https://translate.google.com/)
-
 * * *
 
  Ok 
@@ -401,10 +399,4 @@ Google Translate is not support in your browser. To translate this page, please 
 
 Close Form Filler
 
-![Image 6](https://www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png)
-
-Original text
-
-Rate this translation
-
-Your feedback will be used to help improve Google Translate
+Feedback

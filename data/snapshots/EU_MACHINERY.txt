@@ -7,7 +7,7 @@ Markdown Content:
 
 ## EU machinery legislation
 
-One of the main legislations governing the harmonisation of essential health and safety requirements for machinery at EU level is the current[Machinery Directive 2006/42/EC](http://data.europa.eu/eli/dir/2006/42/oj).
+One of the main pieces of legislation governing the harmonisation of essential health and safety requirements for machinery at EU level is the new [Machinery Regulation(EU) 2023/1230](https://eur-lex.europa.eu/eli/reg/2023/1230/oj) that replaces the current[Machinery Directive 2006/42/EC](http://data.europa.eu/eli/dir/2006/42/oj) from 20 January 2027.
 
 ### The Machinery Directive
 
@@ -16,7 +16,7 @@ The**Directive**
 *   promotes the**free movement of machinery within the single market**
 *   guarantees a**high level of protection for EU workers and citizens**
 
-As it is a 'new approach' directive, it promotes harmonisation through a combination of mandatory essential health and safety requirements and voluntary[harmonised standards](https://single-market-economy.ec.europa.eu/single-market/european-standards/harmonised-standards/machinery-md_en)reflecting the state-of-the-art. The Directive**applies to products that are placed on the EU market for the first time**or when existing machinery is modified to such extent that it becomes de facto new machinery.
+As it is a 'new approach' directive, it promotes harmonisation through a combination of mandatory essential health and safety requirements and voluntary[harmonised standards](https://single-market-economy.ec.europa.eu/single-market/european-standards/harmonised-standards/machinery-md_en)reflecting the state-of-the-art.
 
 The Machinery Directive was amended a few times to take account of technical progress. See the latest[consolidated version of the Machinery Directive](https://eur-lex.europa.eu/eli/dir/2006/42/2019-07-26).
 
@@ -26,7 +26,7 @@ The**new**[Machinery Regulation (EU) 2023/1230](https://eur-lex.europa.eu/eli/re
 
 The regulation aligns with the[New Legislative Framework](https://single-market-economy.ec.europa.eu/single-market/goods/new-legislative-framework_en). It continues to promote harmonisation through a combination of mandatory essential health and safety requirements and voluntary harmonised standards, as with the current Machinery Directive.
 
-The**Regulation**
+The**regulation applies as of 20 January 2027 to products that are placed on the EU market for the first time** or when existing machinery is modified to such extent that it becomes de facto new machinery.The regulation
 
 *   increases legal certainty, through uniform application
 *   integrates provisions for machinery with safety functions that are AI-powered
@@ -34,13 +34,16 @@ The**Regulation**
 *   addresses the conformity assessment of machinery presenting a higher risk factor
 *   updates certain product category-specific provisions
 *   clarifies conditions under which the instructions for use and the declaration of conformity can be provided in a digital format
-*   applies on a mandatory basis as of 20 January 2027
 
 Article 6(9) of the new Machinery Regulation requires EU countries to periodically provide data and information on accidents or damage to health caused by machinery or related products. The Commission has provided [guidance and a standardised template](https://ec.europa.eu/docsroom/documents/62294) for collecting that data and information.
 
+*   [List of European harmonised standards in support of Regulation(EU)2023/1230](https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/machinery-mr_en)
+
+The European Commission adopted a master list of around 800 harmonised standards to make it easier and less costly for manufacturers to comply with the new EU Machinery Regulation. By providing a common set of technical solutions across the single market, these standards help manufacturers demonstrate compliance with EU safety requirements, saving time and resources, particularly for small and medium-sized enterprises and mid-caps and providing legal uncertainty.
+
 ### Compliance and conformity
 
-All machinery placed on the EU market before 20 January 2027 must comply with the current Machinery Directive 2006/42/EC. Manufacturers are allowed to state on an EU Declaration of Conformity that such machinery also conforms with Machinery Regulation (EU) 2023/1230 if applicable.
+All machinery placed on the EU market before 20 January 2027 must comply with the Machinery Directive 2006/42/EC. Manufacturers are allowed to state on an EU Declaration of Conformity that such machinery also conforms with Machinery Regulation (EU) 2023/1230 if applicable.
 
 ## Guidance documents
 
@@ -93,12 +96,9 @@ The following 'recommendation for use' sheets reflect the common position of the
 
 ## In the making
 
-[Proposal for a Regulation on the approval and market surveillance of non-road mobile machinery circulating on public roads](https://circabc.europa.eu/ui/group/126cd31c-cf60-47b6-8f9c-5ab34b6d4b2f/library/c1b19d9a-8daa-49bd-bfad-ec874abc291b/details?download=true)
+[Regulation (EU) 2025/14 on the approval and market surveillance of non-road mobile machinery circulating on public roads](https://eur-lex.europa.eu/eli/reg/2025/14/oj/eng) was adopted on 19 December 2024 and applies from 29 January 2028. The implementing and delegated acts provided in this regulation are under preparation and planned for adoption in the course of 2027.
 
 ## Other relevant information
 
-*   Publicly available meeting minutes of the
-    *   [Machinery Working Group (from 1997 to 2020 – no longer an active group)](https://ec.europa.eu/docsroom/documents/44773)
-    *   Commission Expert Group on[Machinery (from 2021)](https://circabc.europa.eu/ui/group/126cd31c-cf60-47b6-8f9c-5ab34b6d4b2f/library/94791da7-0aa3-4734-a8cb-e32cf4a91cf1)
-
+*   Publicly available meeting minutes of the Commission Expert Group on[Machinery (from 2021)](https://circabc.europa.eu/ui/group/126cd31c-cf60-47b6-8f9c-5ab34b6d4b2f/library/94791da7-0aa3-4734-a8cb-e32cf4a91cf1)
 *   [Machinery standardisation](https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/machinery-md_en): European harmonised standards under Directive 2006/42/EC
