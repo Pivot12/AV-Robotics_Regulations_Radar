@@ -2,7 +2,7 @@ Title: Autonomous Vehicles - California DMV
 
 URL Source: https://www.dmv.ca.gov/portal/vehicle-industry-services/autonomous-vehicles/
 
-Published Time: Wed, 23 Dec 2026 15:22:30 GMT
+Published Time: Thu, 24 Dec 2026 15:16:13 GMT
 
 Markdown Content:
 Ask DMV
@@ -34,8 +34,6 @@ The content currently in English is the official and accurate source for the pro
 *   [MyDMV](https://www.dmv.ca.gov/portal/mydmv)
 
  Search to find a office, self-service kiosk, and community partners.  
-
-### Top Search Results
 
  Submit search form 
 
@@ -390,8 +388,6 @@ The following pages provided on the DMV website cannot be translated using Googl
 *   Field Office Locations
 *   Online Applications
 
-Powered by [![Image 5: Google Translate](https://www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png)Translate](https://translate.google.com/)
-
 * * *
 
  Ok 
@@ -402,11 +398,3 @@ Powered by [![Image 5: Google Translate](https://www.gstatic.com/images/branding
 Google Translate is not support in your browser. To translate this page, please [install the Google Toolbar (opens in new window)](https://support.google.com/toolbar/answer/81376).
 
 Close Form Filler
-
-![Image 6](https://www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png)
-
-Original text
-
-Rate this translation
-
-Your feedback will be used to help improve Google Translate
