@@ -2,7 +2,7 @@ Title: Autonomous Vehicles - California DMV
 
 URL Source: https://www.dmv.ca.gov/portal/vehicle-industry-services/autonomous-vehicles/
 
-Published Time: Mon, 28 Dec 2026 18:20:33 GMT
+Published Time: Tue, 29 Dec 2026 16:06:03 GMT
 
 Markdown Content:
 Ask DMV
@@ -34,6 +34,8 @@ The content currently in English is the official and accurate source for the pro
 *   [MyDMV](https://www.dmv.ca.gov/portal/mydmv)
 
  Search to find a office, self-service kiosk, and community partners.  
+
+### Top Search Results
 
  Submit search form 
 
